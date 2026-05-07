@@ -1,0 +1,4 @@
+[settings]
+name = "GigaLearn-PRL"
+run_command = "C:\\Users\\THIBA\\Desktop\\_Work\\PRL\\venv\\Scripts\\python bot.py"
+agent_id = "prl/gigalearn"
